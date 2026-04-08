@@ -1,0 +1,41 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="#F0E8FC" stroke="#764ba2" stroke-width="2"/>
+  
+  <!-- Gear 1 (left) -->
+  <g>
+    <circle cx="75" cy="100" r="20" fill="#764ba2"/>
+    <circle cx="75" cy="100" r="15" fill="white"/>
+    
+    <!-- Gear teeth -->
+    <rect x="73" y="70" width="4" height="12" fill="#764ba2"/>
+    <rect x="73" y="118" width="4" height="12" fill="#764ba2"/>
+    <rect x="43" y="98" width="12" height="4" fill="#764ba2"/>
+    <rect x="95" y="98" width="12" height="4" fill="#764ba2"/>
+    
+    <!-- Diagonal teeth -->
+    <rect x="52" y="82" width="3" height="9" fill="#764ba2" transform="rotate(45 55.5 86.5)"/>
+    <rect x="95" y="125" width="3" height="9" fill="#764ba2" transform="rotate(45 96.5 129.5)"/>
+  </g>
+  
+  <!-- Gear 2 (right) -->
+  <g>
+    <circle cx="125" cy="100" r="20" fill="#667eea"/>
+    <circle cx="125" cy="100" r="15" fill="white"/>
+    
+    <!-- Gear teeth -->
+    <rect x="123" y="70" width="4" height="12" fill="#667eea"/>
+    <rect x="123" y="118" width="4" height="12" fill="#667eea"/>
+    <rect x="93" y="98" width="12" height="4" fill="#667eea"/>
+    <rect x="145" y="98" width="12" height="4" fill="#667eea"/>
+  </g>
+  
+  <!-- Center connection line -->
+  <line x1="95" y1="100" x2="105" y2="100" stroke="#333" stroke-width="2"/>
+  
+  <!-- Wrench icon in center -->
+  <g transform="translate(100, 150)">
+    <rect x="-8" y="-2" width="16" height="4" fill="#27AE60" rx="2"/>
+    <circle cx="-8" cy="0" r="4" fill="none" stroke="#27AE60" stroke-width="2"/>
+  </g>
+</svg>

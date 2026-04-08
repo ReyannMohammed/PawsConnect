@@ -1,0 +1,28 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="#E8F4F8" stroke="#667eea" stroke-width="2"/>
+  
+  <!-- GPS satellite circles -->
+  <circle cx="100" cy="100" r="20" fill="none" stroke="#667eea" stroke-width="3" opacity="0.6"/>
+  <circle cx="100" cy="100" r="40" fill="none" stroke="#667eea" stroke-width="2" opacity="0.4"/>
+  <circle cx="100" cy="100" r="60" fill="none" stroke="#667eea" stroke-width="1.5" opacity="0.2"/>
+  
+  <!-- Center GPS pin -->
+  <g>
+    <!-- Pin shape -->
+    <path d="M 100 50 C 115 50 130 65 130 85 C 130 105 100 140 100 140 C 100 140 70 105 70 85 C 70 65 85 50 100 50 Z" fill="#667eea" stroke="#333" stroke-width="2"/>
+    
+    <!-- Inner circle -->
+    <circle cx="100" cy="80" r="10" fill="white" stroke="#667eea" stroke-width="2"/>
+  </g>
+  
+  <!-- Satellite points -->
+  <circle cx="140" cy="70" r="6" fill="#764ba2"/>
+  <circle cx="160" cy="100" r="6" fill="#764ba2"/>
+  <circle cx="140" cy="130" r="6" fill="#764ba2"/>
+  <circle cx="60" cy="130" r="6" fill="#764ba2"/>
+  
+  <!-- Connection lines to satellites -->
+  <line x1="100" y1="100" x2="140" y2="70" stroke="#667eea" stroke-width="1.5" stroke-dasharray="4" opacity="0.5"/>
+  <line x1="100" y1="100" x2="160" y2="100" stroke="#667eea" stroke-width="1.5" stroke-dasharray="4" opacity="0.5"/>
+</svg>
